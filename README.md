@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/hairglasses-oss/agent-latency-go/actions/workflows/ci.yml/badge.svg)](https://github.com/hairglasses-oss/agent-latency-go/actions/workflows/ci.yml)
 
-Keep the most recent latency samples in memory and query exact percentiles of that window. Go 1.25 or later, standard library only.
+Keep the most recent latency samples in memory and query exact percentiles of that window. Go 1.26 or later, standard library only.
 
 ## Install
 
