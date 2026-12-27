@@ -1,0 +1,13 @@
+agent-latency-go
+
+Derived from earlier unpublished work by the same author, under
+Apache License 2.0.
+
+Modified files
+
+The duration package began as a latency tracker from that work.
+The nanos package began as a second latency tracker from that work.
+Both now share internal/window/window.go for FIFO sampling and rank selection.
+The duration mean uses wide arithmetic and both trackers support zero values.
+
+The upstream LICENSE is included unchanged.
