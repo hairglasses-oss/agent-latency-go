@@ -49,6 +49,10 @@ Each tracker retains 100,000 samples by default, including its zero value. A pos
 
 Run `go vet ./...`, `go test -race ./...` and `go test -coverpkg=./... .`. The root tests exercise both adapters, concurrent snapshots and reset, eviction, arithmetic overflow and timestamp handling.
 
+## How it was built
+
+The owner designed the packages and directed AI coding agents to write most of the code. The CI checks (gofmt, `go vet`, race-enabled tests and `govulncheck`) gate every change.
+
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE), which document the two upstream implementations and modifications.
